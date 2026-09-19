@@ -40,18 +40,18 @@ const HeroComponent = () => {
 
         <motion.p
           variants={itemVariants}
-          className="mt-8 text-slate-400 text-base sm:text-lg leading-7 sm:leading-8"
+          className="mt-8 text-slate-300 text-base sm:text-lg leading-7 sm:leading-8"
         >
           Senior Front-End Developer with 6 years of experience, specializing in
-          building high-performance applications with Next.js and TypeScript.
-          Proven track record of working remotely on complex, large-scale
-          projects for international markets, including the USA, Canada and
-          Europe. Expertise in owning end-to-end front-end architecture, with a
-          strong focus on scalability, maintainability, and seamless third-party
-          integrations. A highly reliable problem solver, recognized for
-          resolving critical technical challenges in complex, production
-          environments with substantial user bases, and driving product
-          decisions that balanced technical quality with business outcomes.
+          building scalable and maintainable applications with Next.js and
+          TypeScript. Proven experience working remotely on complex, large-scale
+          projects for international markets, including the U.S., Canada, and
+          Europe. Experienced in owning end-to-end front-end architecture, with
+          a strong focus on scalability, maintainability, and third-party
+          integrations. A reliable problem solver with experience resolving
+          complex technical challenges in production environments and
+          contributing to product decisions that balance technical quality with
+          business needs.
         </motion.p>
 
         <motion.div

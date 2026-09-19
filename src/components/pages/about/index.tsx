@@ -23,35 +23,35 @@ const AboutComponent = () => {
         className="mt-12 space-y-8 text-slate-300 leading-8"
       >
         <p>
-          With 6 years of deep-dive experience in front-end architecture, I
-          specialize in building scalable, maintainable, and
-          performance-optimized web applications. Having spent nearly 4 years
-          working remotely with international markets, I have developed a sharp
-          focus on cross-cultural collaboration, agile methodologies, and the
-          ability to deliver enterprise-grade solutions that stand the test of
-          time.
+          With 6 years of experience in web development, I specialize in
+          building scalable, maintainable, and performance-optimized web
+          applications. Having spent nearly 4 years working remotely as a
+          front-end developer with international teams and clients across the
+          U.S., Canada, and Europe, I have developed a strong focus on front-end
+          architecture, cross-functional collaboration, agile methodologies, and
+          delivering reliable solutions for complex products.
         </p>
 
         <p>
           My approach is rooted in the philosophy that great code is not just
-          about functionality, but about long-term sustainability. I am deeply
-          passionate about architecting robust component systems, ensuring
+          about functionality, but also about long-term maintainability. I am
+          deeply passionate about designing robust component systems, ensuring
           seamless integration between front-end logic and backend services, and
-          proactively identifying gaps that others missed to keep the whole
-          product on track.
+          proactively identifying gaps and technical issues that can affect the
+          overall product.
         </p>
 
         <p>
-          Whether it is optimizing complex React state management, implementing
-          performance-driven GraphQL architectures, or ensuring a pixel-perfect
+          Whether it is optimizing complex React state management, working with
+          GraphQL and API integrations, or ensuring a pixel-perfect
           design-to-code transition, I thrive in challenging environments where
           attention to detail and a commitment to clean, testable code are the
           cornerstones of success.
         </p>
 
         <p className="border-l-2 border-sky-400 pl-6 italic text-slate-400">
-          "I don’t just write code; I engineer solutions that enable teams to
-          scale and products to delight their users."
+          "I don’t just write code; I engineer solutions that help teams scale
+          and products evolve."
         </p>
 
         <div className="pt-8">
