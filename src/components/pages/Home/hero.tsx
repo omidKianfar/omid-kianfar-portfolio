@@ -42,7 +42,7 @@ const HeroComponent = () => {
           variants={itemVariants}
           className="mt-8 text-slate-300 text-base sm:text-lg leading-7 sm:leading-8"
         >
-          Senior Front-End Developer with 6 years of experience, specializing in
+          Front-End Developer with 6 years of experience, specializing in
           building scalable and maintainable applications with Next.js and
           TypeScript. Proven experience working remotely on complex, large-scale
           projects for international markets, including the U.S., Canada, and
