@@ -8,6 +8,7 @@ type experienceType = {
   id: number;
   title: string;
   company?: string;
+  url: string;
   HowWork?: string;
   WhatDo?: [];
   techStack?: string[];
@@ -19,4 +20,4 @@ type experienceWhatDo = {
   desdription?: string;
 };
 
-export type { TitleComponentProps, experienceType,experienceWhatDo };
+export type { TitleComponentProps, experienceType, experienceWhatDo };

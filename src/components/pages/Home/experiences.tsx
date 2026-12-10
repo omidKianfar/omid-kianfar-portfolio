@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import TitleComponent from "./title";
 import { ExperiencesData } from "./data";
 import { experienceType, experienceWhatDo } from "./type";
+import Link from "next/link";
 
 const ExperiencesComponent = () => {
   return (
@@ -17,7 +18,10 @@ const ExperiencesComponent = () => {
 
       <div className="mt-12 space-y-16 border-l border-white/10 pl-8">
         {ExperiencesData.map((experience) => (
-          <ExperienceItem key={experience.id} experience={experience as experienceType} />
+          <ExperienceItem
+            key={experience.id}
+            experience={experience as experienceType}
+          />
         ))}
       </div>
     </section>
@@ -26,7 +30,9 @@ const ExperiencesComponent = () => {
 
 const ExperienceItem = ({ experience }: { experience: experienceType }) => {
   const [showAll, setShowAll] = useState(false);
-  const visibleItems = showAll ? experience?.techStack : experience?.techStack?.slice(0, 15);
+  const visibleItems = showAll
+    ? experience?.techStack
+    : experience?.techStack?.slice(0, 15);
   const hasMore = experience?.techStack?.length! > 15;
 
   return (
@@ -41,7 +47,13 @@ const ExperienceItem = ({ experience }: { experience: experienceType }) => {
       <h3 className="text-xl font-bold text-white">{experience.title}</h3>
 
       <div className="flex flex-wrap items-center gap-2 mt-1 mb-4">
-        <span className="text-sky-400 font-medium">{experience.company}</span>
+        <Link
+          href={experience.url}
+          title={experience.url !== "" ? experience.url : ""}
+          className={`text-sky-400 font-medium ${experience.url === "" ? "cursor-default" : "cursor-pointer"}`}
+        >
+          {experience.company}
+        </Link>
         <span className="text-slate-100 text-sm">| {experience.HowWork}</span>
       </div>
 

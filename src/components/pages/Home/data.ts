@@ -17,8 +17,9 @@ const ExperiencesData = [
   {
     id: 2,
     title: "Front-End Developer",
-    company: "Ifuturesoftware Company | Remote (Dubai, UAE)",
+    company: "ifuturesoftware Company | Remote (Dubai, UAE)",
     HowWork: "Part-Time | Oct 2025 – Jan 2026",
+    url: "https://www.linkedin.com/company/ifuturesoftware/posts/?feedView=all",
     WhatDo: [
       {
         id: 1,
@@ -73,6 +74,7 @@ const ExperiencesData = [
     title: "Front-End Developer",
     company: "Apsy Company | Remote (Los Angeles, CA)",
     HowWork: "Full-Time | May 2022 – Sep 2025",
+    url: "https://www.linkedin.com/company/apsyapps/",
     WhatDo: [
       {
         id: 1,
@@ -173,6 +175,7 @@ const ExperiencesData = [
     title: "Full-Stack Web Developer",
     company: "Freelance | Remote (Tehran, Iran)",
     HowWork: "Jun 2020 – Mar 2022",
+    url: "",
     WhatDo: [
       {
         id: 1,
